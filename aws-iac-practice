@@ -32,3 +32,5 @@ terraform init
 terraform validate # sucessfull
 terraform plan
 terrafoem apply
+
+
